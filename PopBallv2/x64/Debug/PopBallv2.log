@@ -1,0 +1,23 @@
+﻿  Ball.cpp
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(23,7): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(24,7): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(28,18): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(29,19): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(36,23): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(37,23): warning C4244: '=': conversion from 'int' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(57,13): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(57,9): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(69,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(70,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(73,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(74,15): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(96,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(97,14): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(98,14): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+E:\dev\CppProjects\OOP\PopBallv2\Ball.cpp(99,14): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+  MainForm.cpp
+E:\dev\CppProjects\OOP\PopBallv2\MainForm.cpp(14,12): warning C4244: 'argument': conversion from 'time_t' to 'unsigned int', possible loss of data
+  .NETFramework,Version=v4.7.2.AssemblyAttributes.cpp
+  Generating Code...
+  Ball.obj : MSIL module encountered; incremental linking is disabled for MSIL; performing full link
+  PopBallv2.vcxproj -> E:\dev\CppProjects\OOP\PopBallv2\x64\Debug\PopBallv2.exe

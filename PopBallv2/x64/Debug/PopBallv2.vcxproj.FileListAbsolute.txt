@@ -1,0 +1,6 @@
+E:\CppProjects\OOP\PopBallv2\PopBallv2\x64\Debug\PopBallv2.vcxproj.AssemblyReference.cache
+E:\CppProjects\OOP\PopBallv2\PopBallv2\x64\Debug\PopBallv2.MainForm.resources
+E:\CppProjects\OOP\PopBallv2\PopBallv2\x64\Debug\PopBallv2.vcxproj.GenerateResource.cache
+E:\dev\CppProjects\OOP\PopBallv2\PopBallv2\x64\Debug\PopBallv2.vcxproj.AssemblyReference.cache
+E:\dev\CppProjects\OOP\PopBallv2\PopBallv2\x64\Debug\PopBallv2.MainForm.resources
+E:\dev\CppProjects\OOP\PopBallv2\PopBallv2\x64\Debug\PopBallv2.vcxproj.GenerateResource.cache
